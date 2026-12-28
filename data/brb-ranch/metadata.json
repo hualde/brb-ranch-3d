@@ -1,0 +1,135 @@
+{
+  "property": {
+    "name": "BRB Ranch",
+    "subtitle": "Concho County, TX (Millersview) \u00b7 519\u00b1 Acres",
+    "address": "FM 2134, Millersview, TX (Concho County)",
+    "acres": 519,
+    "acresLabel": "519\u00b1 Acres",
+    "price": "$2,495,480",
+    "county": "Concho County, TX",
+    "brokerage": "Texas Ranch Sales",
+    "brokerName": "Holmes Williams",
+    "listingUrl": "https://texasranchsalesllc.com/property/brb-519-acre-hunting-ranch-concho-county-texas/",
+    "elevationRangeFt": [
+      1587,
+      1668
+    ],
+    "highestPeakFt": 2187,
+    "parcelsCount": 4,
+    "usfsDistanceMiles": 0
+  },
+  "origin": {
+    "lon": -99.7104,
+    "lat": 31.4642,
+    "mPerDegLon": 95038.57798714894,
+    "mPerDegLat": 110878.1769944638,
+    "baseElevationM": 487.51
+  },
+  "inner": {
+    "minE": -1440.0,
+    "maxE": 1440.0,
+    "minN": -1440.0,
+    "maxN": 1440.0,
+    "nx": 769,
+    "nz": 769,
+    "step": 3.75,
+    "minElevM": 479.1875915527344,
+    "maxElevM": 510.1476745605469
+  },
+  "outer": {
+    "minE": -25200.0,
+    "maxE": 46800.0,
+    "minN": -32400.0,
+    "maxN": 32400.0,
+    "nx": 801,
+    "nz": 721,
+    "step": 90.0,
+    "minElevM": 390.9941101074219,
+    "maxElevM": 666.6952514648438,
+    "holeCol0": 264,
+    "holeCol1": 296,
+    "holeRow0": 344,
+    "holeRow1": 376
+  },
+  "chm": {
+    "size": 512,
+    "maxHeightM": 30.0
+  },
+  "stats": {
+    "treeCount": 23743,
+    "hydroSegments": 3532,
+    "roadsCount": 719,
+    "buildingsCount": 2
+  },
+  "qualityAudit": {
+    "totalTrees": 23743,
+    "onRanchTrees": 9213,
+    "liveOakTrees": 2600,
+    "juniperTrees": 7995,
+    "mesquiteTrees": 12892,
+    "hackberryTrees": 256,
+    "waterPolygonsChecked": 9293,
+    "waterLinesChecked": 4017,
+    "roofsChecked": 7,
+    "crownsTouchingWaterPolygons": 0,
+    "crownsTouchingWaterLines": 0,
+    "crownsTouchingRoofs": 0
+  },
+  "anchors": {
+    "usfsBorder": [
+      3839.6,
+      643.1
+    ],
+    "headquarters": [
+      -413.5106922777209,
+      39.29149073487575
+    ],
+    "pond": [
+      -413.5,
+      39.3
+    ],
+    "highCountry": [
+      -1057.5,
+      1305.0
+    ],
+    "fenceCorner": [
+      -1068.5,
+      -608.3
+    ],
+    "fenceBounds": [
+      -1068.5,
+      -608.3,
+      683.0,
+      605.6
+    ],
+    "millersview": [
+      -3164.8,
+      -4357.5
+    ],
+    "ivieReservoir": [
+      3839.6,
+      3969.4
+    ],
+    "fm2134": [
+      -2651.6,
+      -22.2
+    ],
+    "paintRock": [
+      -19901.1,
+      4878.6
+    ],
+    "eden": [
+      -12877.7,
+      -27486.7
+    ]
+  },
+  "sources": [
+    "USGS 3DEP 1/3 arc-second DEM",
+    "USGS / USDA NAIP orthoimagery",
+    "TxGIO StratMap Land Parcels (Concho CAD)",
+    "MRLC NLCD 2021",
+    "USGS NHD and OpenStreetMap water",
+    "USGS National Map Transportation",
+    "FEMA / ORNL USA Structures"
+  ]
+}
